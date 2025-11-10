@@ -1,0 +1,8 @@
+ec\edu\espoch\cafeandino\CafeAndino.class
+ec\edu\espoch\cafeandino\numeraciones\EstadoPedido.class
+ec\edu\espoch\cafeandino\clases\ItemPedido.class
+ec\edu\espoch\cafeandino\numeraciones\Talla.class
+ec\edu\espoch\cafeandino\clases\Cliente.class
+ec\edu\espoch\cafeandino\clases\Factura.class
+ec\edu\espoch\cafeandino\clases\Promocion.class
+ec\edu\espoch\cafeandino\clases\Pedido.class
